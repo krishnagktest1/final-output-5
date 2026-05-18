@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE reference PUBLIC "-//OASIS//DTD DITA Reference//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/reference.dtd">
+<reference id="content_type_7f20d1">
+  <title>Content Type</title>
+  <shortdesc>Requests made to the API must be encoded asJSONand contain the header</shortdesc>
+  <prolog>
+    <author type="creator">Gunjan Kabra</author>
+    <critdates>
+      <created date="Apr 15, 2021"/>
+      <revised modified="Apr 15, 2021"/>
+    </critdates>
+  </prolog>
+  <refbody>
+    <section>
+      <p>Requests made to the API must be encoded as <b>JSON</b> and contain the header</p>
+    </section>
+    <table>
+      <tgroup cols="1">
+        <colspec colname="col1"/>
+        <tbody>
+          <row>
+            <entry>
+              <p>
+                <codeph>Content-Type: application/json</codeph>
+              </p>
+            </entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </table>
+  </refbody>
+</reference>

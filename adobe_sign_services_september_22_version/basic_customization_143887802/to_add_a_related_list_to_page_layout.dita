@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/task.dtd">
+<task id="to_add_a_related_list_to_page_layout_289e11">
+  <title>To add a related list to page layout</title>
+  <prolog>
+    <author type="creator">Gunjan Kabra</author>
+    <critdates>
+      <created date="Mar 09, 2021"/>
+      <revised modified="Mar 09, 2021"/>
+    </critdates>
+  </prolog>
+  <taskbody>
+    <steps>
+      <step>
+        <cmd>From the App Launcher, find and open the Conga CLM<b> </b>app.</cmd>
+        <info>
+          <p>From the App Launcher, find and open the Conga CLM<b> </b>app.</p>
+        </info>
+      </step>
+      <step>
+        <cmd>Click the <b>Agreements</b> tab from the navigation bar. You can perform the same action on the Proposals tab in the Conga CPQ app as well. </cmd>
+        <info>
+          <note type="note">
+            <p>Note</p>
+            <note type="note">
+              <p>Select the appropriate object. You can add a related list to objects like Contacts, Proposals, Opportunities, and more.</p>
+            </note>
+          </note>
+        </info>
+      </step>
+      <step>
+        <cmd>Select an agreement and click the <b>Edit Layout</b> link.</cmd>
+      </step>
+      <step>
+        <cmd>From the layout pane, click <b>Related Lists.</b></cmd>
+        <info/>
+        <info/>
+      </step>
+      <step>
+        <cmd>Drag and drop the appropriate related list to the appropriate location. It is recommended to have eSignatures, Document Versions, and Notes &amp; Attachments related lists in the page layout for agreement or quote/proposal. </cmd>
+      </step>
+      <step>
+        <cmd>Click <b>Save</b>.</cmd>
+        <info/>
+      </step>
+    </steps>
+  </taskbody>
+</task>

@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/task.dtd">
+<task id="upgrading_adobe_sign_services_frommay_22_to_september_22_074cd6">
+  <title>Upgrading Adobe Sign Services fromMay '22 to September '22</title>
+  <prolog>
+    <author type="creator">Joseph Quick</author>
+    <critdates>
+      <created date="Sep 20, 2022"/>
+      <revised modified="Sep 20, 2022"/>
+    </critdates>
+  </prolog>
+  <taskbody>
+    <steps>
+      <step>
+        <cmd>Go to <b>Setup</b> &gt; <b>Installed Packages</b> and ensure that your current Salesforce org has the following May '22 packages installed. Also, ensure that you have the following packages and dependent packages to upgrade to September '22. These packages are required to utilize the new features and enhancements of September '22.</cmd>
+        <info>
+          <table>
+            <tgroup cols="3">
+              <colspec colname="col1"/>
+              <colspec colname="col2"/>
+              <colspec colname="col3"/>
+              <thead>
+                <row>
+                  <entry>
+                    <p>Product</p>
+                  </entry>
+                  <entry>
+                    <p>May '22Upgrade Version (Name | Number)</p>
+                  </entry>
+                  <entry>
+                    <p>September '22Upgrade Version (Name | Number)</p>
+                  </entry>
+                </row>
+              </thead>
+              <tbody>
+                <row>
+                  <entry>
+                    <p>Conga Base Library</p>
+                  </entry>
+                  <entry>
+                    <p>3.1.235 | 3.235</p>
+                  </entry>
+                  <entry>
+                    <p>3.1.238 | 3.238</p>
+                  </entry>
+                </row>
+                <row>
+                  <entry>
+                    <p>Conga Contract Lifecycle Management</p>
+                  </entry>
+                  <entry>
+                    <p>13.1.683 | 13.683</p>
+                  </entry>
+                  <entry>
+                    <p>13.1.683 | 13.683</p>
+                  </entry>
+                </row>
+                <row>
+                  <entry>
+                    <p>Conga Quote Management </p>
+                  </entry>
+                  <entry>
+                    <p>11.0.0242 | 11.242</p>
+                  </entry>
+                  <entry>
+                    <p>11.0.0242 | 11.242</p>
+                  </entry>
+                </row>
+                <row>
+                  <entry>
+                    <p>Adobe Sign</p>
+                  </entry>
+                  <entry>
+                    <p>24.2</p>
+                  </entry>
+                  <entry>
+                    <p>24.2</p>
+                  </entry>
+                </row>
+                <row>
+                  <entry>
+                    <p>Conga CLM EchoSign Integration <b> </b></p>
+                  </entry>
+                  <entry>
+                    <p>10.1.73 | 10.73</p>
+                  </entry>
+                  <entry>
+                    <p>10.1.73 | 10.73</p>
+                  </entry>
+                </row>
+                <row>
+                  <entry>
+                    <p>Conga Quote EchoSign Integration</p>
+                  </entry>
+                  <entry>
+                    <p>2.0.0014 | 2.14</p>
+                  </entry>
+                  <entry>
+                    <p>2.0.0014 | 2.14</p>
+                  </entry>
+                </row>
+              </tbody>
+            </tgroup>
+          </table>
+        </info>
+      </step>
+      <step>
+        <cmd>Perform the upgrade. The upgrade procedure is the same as the installation procedure. For detailed information on installing Adobe Sign Services managed packages, see <xref href="../installing_adobe_sign_packages_143887799/installing_adobe_sign_packages.dita">Installing Adobe Sign Services Packages</xref>.</cmd>
+        <info>
+          <xref href="../installing_adobe_sign_packages_143887799/installing_adobe_sign_packages.dita">Installing Adobe Sign Services Packages</xref>
+        </info>
+      </step>
+      <step>
+        <cmd>After the upgrade is complete, perform the <xref href="../post_installation_configuratio_143887800/postinstallation_configuration.dita">Post-Install Configuration</xref> tasks.</cmd>
+        <info>
+          <xref href="../post_installation_configuratio_143887800/postinstallation_configuration.dita">Post-Install Configuration</xref>
+        </info>
+      </step>
+      <step>
+        <cmd>Go to <b>Setup</b> &gt; <b>Installed Packages</b> and ensure that your current Salesforce org has the following December '21 packages installed. Also, ensure that you have the following packages and dependent packages to upgrade to September'22. These packages are required to utilize the new features and enhancements of September'22.</cmd>
+        <info>
+          <table>
+            <tgroup cols="3">
+              <colspec colname="col1"/>
+              <colspec colname="col2"/>
+              <colspec colname="col3"/>
+              <thead>
+                <row>
+                  <entry>
+                    <p>Product</p>
+                  </entry>
+                  <entry>
+                    <p>December '21Upgrade Version (Name | Number)</p>
+                  </entry>
+                  <entry>
+                    <p>September '22Upgrade Version (Name | Number)</p>
+                  </entry>
+                </row>
+              </thead>
+              <tbody>
+                <row>
+                  <entry>
+                    <p>Conga Base Library</p>
+                  </entry>
+                  <entry>
+                    <p>2.2.223 | 2.223</p>
+                  </entry>
+                  <entry>
+                    <p>3.1.238 | 3.238</p>
+                  </entry>
+                </row>
+                <row>
+                  <entry>
+                    <p>Conga Contract Lifecycle Management</p>
+                  </entry>
+                  <entry>
+                    <p>12.2.0654 | 12.654</p>
+                  </entry>
+                  <entry>
+                    <p>13.1.683 | 13.683</p>
+                  </entry>
+                </row>
+                <row>
+                  <entry>
+                    <p>Conga Quote Management </p>
+                  </entry>
+                  <entry>
+                    <p>11.0.0242 | 11.242</p>
+                  </entry>
+                  <entry>
+                    <p>11.0.0242 | 11.242</p>
+                  </entry>
+                </row>
+                <row>
+                  <entry>
+                    <p>Adobe Sign</p>
+                  </entry>
+                  <entry>
+                    <p>23.14</p>
+                  </entry>
+                  <entry>
+                    <p>24.2</p>
+                  </entry>
+                </row>
+                <row>
+                  <entry>
+                    <p>Conga CLM EchoSign Integration <b> </b></p>
+                  </entry>
+                  <entry>
+                    <p>9.2.69 | 9.69</p>
+                  </entry>
+                  <entry>
+                    <p>10.1.73 | 10.73</p>
+                  </entry>
+                </row>
+                <row>
+                  <entry>
+                    <p>Conga Quote EchoSign Integration</p>
+                  </entry>
+                  <entry>
+                    <p>2.0.0014 | 2.14</p>
+                  </entry>
+                  <entry>
+                    <p>2.0.0014 | 2.14</p>
+                  </entry>
+                </row>
+              </tbody>
+            </tgroup>
+          </table>
+        </info>
+      </step>
+      <step>
+        <cmd>Perform the upgrade. The upgrade procedure is the same as the installation procedure. For detailed information on installing Adobe Sign Services managed packages, see <xref href="../installing_adobe_sign_packages_143887799/installing_adobe_sign_packages.dita">Installing Adobe Sign Services Packages</xref>.</cmd>
+        <info>
+          <xref href="../installing_adobe_sign_packages_143887799/installing_adobe_sign_packages.dita">Installing Adobe Sign Services Packages</xref>
+        </info>
+      </step>
+      <step>
+        <cmd>After the upgrade is complete, perform the <xref href="../post_installation_configuratio_143887800/postinstallation_configuration.dita">Post-Install Configuration</xref> tasks.</cmd>
+        <info>
+          <xref href="../post_installation_configuratio_143887800/postinstallation_configuration.dita">Post-Install Configuration</xref>
+        </info>
+      </step>
+    </steps>
+    <result>
+      <p>Upgrading Adobe Sign Services from December '21 to September'22</p>
+    </result>
+  </taskbody>
+</task>

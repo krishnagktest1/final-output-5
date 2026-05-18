@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/task.dtd">
+<task id="to_add_send_for_signature_button_to_page_layout_ab553f">
+  <title>To add Send for Signature button to page layout</title>
+  <prolog>
+    <author type="creator">Gunjan Kabra</author>
+    <critdates>
+      <created date="Mar 09, 2021"/>
+      <revised modified="Mar 09, 2021"/>
+    </critdates>
+  </prolog>
+  <taskbody>
+    <steps>
+      <step>
+        <cmd>From the App Launcher, find and open the Conga CLM<b> </b>app. You can perform the same action in Conga CPQ app as well. </cmd>
+        <info>
+          <p>From the App Launcher, find and open the Conga CLM<b> </b>app. You can perform the same action in Conga CPQ app as well. </p>
+        </info>
+      </step>
+      <step>
+        <cmd>Click the <b>Adobe Sign Admin</b> tab from the navigation bar. </cmd>
+        <info>
+          <p>Click the <b>Adobe Sign Admin</b> tab from the navigation bar. </p>
+        </info>
+      </step>
+      <step>
+        <cmd>Click <b>Send for Signature Components</b>.</cmd>
+        <info>
+          <p>Click <b>Send for Signature Components</b>.</p>
+        </info>
+      </step>
+      <step>
+        <cmd>Click <b>Add to Account</b>. </cmd>
+        <info>
+          <note type="note">
+            <p>Note</p>
+            <note type="note">
+              <p>Page Layout customizations can be applied to Contacts, Contracts, Opportunities, and Leads or any custom object as well. Select the appropriate option.</p>
+            </note>
+          </note>
+        </info>
+      </step>
+      <step>
+        <cmd>Click <b>Page Layouts</b>.</cmd>
+        <info>
+          <p>Click <b>Page Layouts</b>.</p>
+        </info>
+      </step>
+      <step>
+        <cmd>Click<b> Edit</b> next to the Account Layout you want to customize.</cmd>
+        <info>
+          <p>Click<b> Edit</b> next to the Account Layout you want to customize.</p>
+        </info>
+      </step>
+      <step>
+        <cmd>Click <b>Buttons</b> on the layout editor.</cmd>
+        <info>
+          <p>Click <b>Buttons</b> on the layout editor.</p>
+        </info>
+      </step>
+      <step>
+        <cmd>Drag and drop <b>Send for Signature</b> to the <b>Custom Buttons</b> section on the page layout below. 
+<fig><image href="../attachments/143887802/143887828.png" placement="inline"><alt></alt></image></fig>
+ </cmd>
+        <info>
+          <p>Drag and drop <b>Send for Signature</b> to the <b>Custom Buttons</b> section on the page layout below.</p>
+        </info>
+        <info/>
+      </step>
+      <step>
+        <cmd>Click <b>Save</b>.</cmd>
+        <info>
+          <p>Click <b>Save</b>.</p>
+        </info>
+      </step>
+    </steps>
+  </taskbody>
+</task>

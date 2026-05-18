@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE topic PUBLIC "-//OASIS//DTD DITA Topic//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/topic.dtd">
+<topic id="adobe_sign_services_for_administrators_vseptember22_ef7bf9">
+  <title>.Adobe Sign Services for Administrators vSeptember-22</title>
+  <shortdesc>With the Adobe Sign Services Administrator Guide, you can find out how Adobe Sign Adapter works and how to manage your organization's and your…</shortdesc>
+  <prolog>
+    <author type="creator">Gunjan Kabra</author>
+    <critdates>
+      <created date="Oct 17, 2022"/>
+      <revised modified="Oct 17, 2022"/>
+    </critdates>
+  </prolog>
+  <body>
+    <p>With the Adobe Sign Services Administrator Guide, you can find out how Adobe Sign Adapter works and how to manage your organization's and your customers' eSignature workflows. </p>
+    <table>
+      <tgroup cols="2">
+        <colspec colname="col1"/>
+        <colspec colname="col2"/>
+        <thead>
+          <row>
+            <entry>
+              <p>Topic</p>
+            </entry>
+            <entry>
+              <p>Description</p>
+            </entry>
+          </row>
+        </thead>
+        <tbody>
+          <row>
+            <entry>
+              <p>What's Covered</p>
+            </entry>
+            <entry>
+              <p>Adobe Sign Services Administrator Guide is designed to provide administrators with information on configuring and setting up Adobe Sign.</p>
+            </entry>
+          </row>
+          <row>
+            <entry>
+              <p>Primary Audience</p>
+            </entry>
+            <entry>
+              <p>Contract Manager, Adobe Sign Administrator</p>
+            </entry>
+          </row>
+          <row>
+            <entry>
+              <p>IT Environment</p>
+            </entry>
+            <entry>
+              <p>Refer to the latest <xref href="https://documentation.conga.com/display/ESIGN/.Spring+%2721+Release+Notes+vSpring-21" scope="external" format="html">Release Notes</xref> for information on System Requirements and Supported Platforms.</p>
+            </entry>
+          </row>
+          <row>
+            <entry>
+              <p>Updates</p>
+            </entry>
+            <entry>
+              <p>For a comprehensive list of updates to this guide for each release, refer to <xref href="https://documentation.conga.com/esign/latest/what-s-new-in-adobe-sign-services-documentation-152574977.html" scope="external" format="html">What's New in Adobe Sign Services Documentation</xref>.</p>
+            </entry>
+          </row>
+          <row>
+            <entry>
+              <p>Other Resources</p>
+            </entry>
+            <entry>
+              <p><i>Conga CLM User Guide</i>: Refer to this guide to set-up the entire contract management process.<i>Adobe Sign Services User Guide</i>: Refer to this guide to set-up the entire Adobe Sign process.<i>X-Author for Contracts User Guide</i>: Refer to this guide for detailed instructions on setting up templates and editing agreement documents.</p>
+            </entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </table>
+    <p>Select one of the following topics for more information:</p>
+    <ul>
+      <li>
+        <xref href="../setting_up_adobe_sign_services_143887798/setting_up_adobe_sign_services.dita">Setting Up Adobe Sign Services</xref>
+      </li>
+      <li>
+        <xref href="../creating_agreement_templates_143887894/creating_agreement_templates_vspring21.dita">Creating Agreement Templates</xref>
+      </li>
+      <li>
+        <xref href="../adding_the_audit_trail_143887808/adding_the_audit_trail.dita">Adding the Audit Trail</xref>
+      </li>
+      <li>
+        <xref href="../configuring_mappings_143887809/configuring_mappings.dita">Configuring Mappings</xref>
+      </li>
+      <li>
+        <xref href="../faqs_143887810/faqs.dita">FAQs</xref>
+      </li>
+    </ul>
+  </body>
+</topic>

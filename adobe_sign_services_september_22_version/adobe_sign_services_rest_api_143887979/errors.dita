@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE reference PUBLIC "-//OASIS//DTD DITA Reference//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/reference.dtd">
+<reference id="errors_ead6e3">
+  <title>Errors</title>
+  <shortdesc>Any request that returns an error follows a standard format. The Adobe Sign Services API will return an array of errors that contains objects…</shortdesc>
+  <prolog>
+    <author type="creator">Gunjan Kabra</author>
+    <critdates>
+      <created date="Apr 15, 2021"/>
+      <revised modified="Apr 15, 2021"/>
+    </critdates>
+  </prolog>
+  <refbody>
+    <section>
+      <p>Any request that returns an error follows a standard format. The Adobe Sign Services API will return an array of errors that contains objects containing the status, title, and data with the error details.</p>
+    </section>
+    <table>
+      <tgroup cols="2">
+        <colspec colname="col1"/>
+        <colspec colname="col2"/>
+        <thead>
+          <row>
+            <entry>
+              <p>
+                <b>Code</b>
+              </p>
+            </entry>
+            <entry>
+              <p>
+                <b>Response</b>
+              </p>
+            </entry>
+          </row>
+        </thead>
+        <tbody>
+          <row>
+            <entry>
+              <p>200</p>
+            </entry>
+            <entry>
+              <p>Success</p>
+            </entry>
+          </row>
+          <row>
+            <entry>
+              <p>400</p>
+            </entry>
+            <entry>
+              <p>Invalid JSON</p>
+            </entry>
+          </row>
+          <row>
+            <entry>
+              <p>500</p>
+            </entry>
+            <entry>
+              <p>Something went wrong on our end</p>
+            </entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </table>
+  </refbody>
+</reference>

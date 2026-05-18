@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/task.dtd">
+<task id="to_attach_a_document_manually_a9f2fc">
+  <title>To attach a document manually</title>
+  <prolog>
+    <author type="creator">Gunjan Kabra</author>
+    <critdates>
+      <created date="Mar 09, 2021"/>
+      <revised modified="Mar 09, 2021"/>
+    </critdates>
+  </prolog>
+  <taskbody>
+    <steps>
+      <step>
+        <cmd>Select the agreement that you want to attach the document.</cmd>
+      </step>
+      <step>
+        <cmd>Under the <b>Notes &amp; Attachments</b> related list, click <b>Attach File</b>.</cmd>
+        <info/>
+        <info/>
+      </step>
+      <step>
+        <cmd>Click <b>Choose File</b> and select the agreement that you want to upload.</cmd>
+        <info>
+          <note type="note">
+            <p>Note</p>
+            <note type="note">
+              <p>Ensure that you do not upload a file of size over 12 MB. You can attach a file larger than 12 MB, but it will not be included in the envelope being sent for eSignature.</p>
+            </note>
+          </note>
+        </info>
+      </step>
+      <step>
+        <cmd>Click <b>Attach File</b>.</cmd>
+        <info/>
+      </step>
+      <step>
+        <cmd>Click <b>Done</b>.
+
+</cmd>
+        <info/>
+        <info/>
+        <info/>
+      </step>
+    </steps>
+    <result>
+      <p>You can also attach the documents manually through <b>Files</b> related list. The uploaded documents are displayed in both <b>Files</b> and <b>Notes &amp; Attachments</b> related list. </p>
+    </result>
+  </taskbody>
+</task>

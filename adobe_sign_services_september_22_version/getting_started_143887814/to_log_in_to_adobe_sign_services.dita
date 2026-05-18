@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/task.dtd">
+<task id="to_log_in_to_adobe_sign_services_fd8141">
+  <title>To log in to Adobe Sign Services</title>
+  <prolog>
+    <author type="creator">Gunjan Kabra</author>
+    <critdates>
+      <created date="Mar 09, 2021"/>
+      <revised modified="Mar 09, 2021"/>
+    </critdates>
+  </prolog>
+  <taskbody>
+    <steps>
+      <step>
+        <cmd>Go to <xref href="http://www.salesforce.com/" scope="external" format="html">http://www.salesforce.com</xref>.
+<b>Or</b>
+If your organization is using a sandbox or test environment to access Adobe Sign (for example, if you are doing user acceptance testing), go to <xref href="http://test.salesforce.com/" scope="external" format="html">http://test.salesforce.com</xref> instead.</cmd>
+        <info>
+          <p>Go to <xref href="http://www.salesforce.com/" scope="external" format="html">http://www.salesforce.com</xref>.</p>
+        </info>
+        <info/>
+        <info/>
+        <info/>
+        <info>
+          <xref href="http://test.salesforce.com/" scope="external" format="html">http://test.salesforce.com</xref>
+        </info>
+      </step>
+      <step>
+        <cmd>In the toolbar at the top of the page, click <b>Login</b>. The login page opens.
+</cmd>
+        <info>
+          <p>In the toolbar at the top of the page, click <b>Login</b>. The login page opens.</p>
+        </info>
+        <info/>
+      </step>
+      <step>
+        <cmd>Enter your User Name and Password, and click <b>Log in</b>.
+</cmd>
+      </step>
+    </steps>
+    <result>
+      <p>You are successfully logged into Adobe Sign Service. </p>
+    </result>
+  </taskbody>
+</task>

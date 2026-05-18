@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/task.dtd">
+<task id="to_manage_adobe_sign_actions_3d538a">
+  <title>To manage Adobe Sign actions</title>
+  <prolog>
+    <author type="creator">Joseph Quick</author>
+    <critdates>
+      <created date="Jul 26, 2022"/>
+      <revised modified="Jul 26, 2022"/>
+    </critdates>
+  </prolog>
+  <taskbody>
+    <steps>
+      <step>
+        <cmd>Under the Recipients section, click <b>Add Recipient</b>.</cmd>
+      </step>
+      <step>
+        <cmd>Select the <b>Recipient Type</b>. The available options are.</cmd>
+        <info>
+          <table>
+            <tgroup cols="2">
+              <colspec colname="col1"/>
+              <colspec colname="col2"/>
+              <thead>
+                <row>
+                  <entry>
+                    <p>Option</p>
+                  </entry>
+                  <entry>
+                    <p>Description</p>
+                  </entry>
+                </row>
+              </thead>
+              <tbody>
+                <row>
+                  <entry>
+                    <p>
+                      <b>Contact</b>
+                    </p>
+                  </entry>
+                  <entry>
+                    <p>Select this option if you want to select an existing contact as a recipient.</p>
+                  </entry>
+                </row>
+                <row>
+                  <entry>
+                    <p>
+                      <b>User</b>
+                    </p>
+                  </entry>
+                  <entry>
+                    <p>Select this option if you want to select an existing user as a recipient.</p>
+                  </entry>
+                </row>
+                <row>
+                  <entry>
+                    <p>
+                      <b>Email</b>
+                    </p>
+                  </entry>
+                  <entry>
+                    <p>Select this option if you want to enter the email address manually.</p>
+                  </entry>
+                </row>
+                <row>
+                  <entry>
+                    <p>
+                      <b>Lead</b>
+                    </p>
+                  </entry>
+                  <entry>
+                    <p>Select this option if you want to enter an existing Lead as a recipient.</p>
+                  </entry>
+                </row>
+                <row>
+                  <entry>
+                    <p>
+                      <b>Group</b>
+                    </p>
+                  </entry>
+                  <entry>
+                    <p>Select this option if you want to enter an existing group as a recipient.</p>
+                  </entry>
+                </row>
+              </tbody>
+            </tgroup>
+          </table>
+        </info>
+      </step>
+      <step>
+        <cmd>Click the <fig><image href="../attachments/190353539/190353537.png" placement="inline"><alt></alt></image></fig> icon for <b>Recipient</b> to look up the recipient. 
+-or-
+Enter the email address of the recipient in the <b>Email</b> text box, if you have selected Email, Contact, User, or Lead as the Recipient Type. </cmd>
+        <info>
+          <p>Click the <fig><image href="../attachments/190353539/190353537.png" placement="inline"><alt></alt></image></fig> icon for <b>Recipient</b> to look up the recipient. 
+-or-
+Enter the email address of the recipient in the <b>Email</b> text box, if you have selected Email, Contact, User, or Lead as the Recipient Type. </p>
+        </info>
+      </step>
+      <step>
+        <cmd>Click <b>Add Recipient</b> and perform steps 2 and 3, if there is a requirement to add more recipients. Choose whether the Recipient is an <b>Acceptor </b>or <b>Signer</b>. </cmd>
+        <info>
+          <p>Click <b>Add Recipient</b> and perform steps 2 and 3, if there is a requirement to add more recipients. Choose whether the Recipient is an <b>Acceptor </b>or <b>Signer</b>. </p>
+        </info>
+      </step>
+      <step>
+        <cmd>Click <b>Add Me</b> to add yourself as a recipient.</cmd>
+        <info>
+          <p>Click <b>Add Me</b> to add yourself as a recipient.</p>
+        </info>
+      </step>
+      <step>
+        <cmd>Click <b>Add CC</b>. Enter the email address of the recipients to send a copy of the document. </cmd>
+        <info>
+          <p>Click <b>Add CC</b>. </p>
+        </info>
+      </step>
+      <step>
+        <cmd>If you have entered multiple recipients, you can perform any of the following steps, if required.Drag and drop the recipient to change the signing order. Enter the order for recipients<b> </b>to allow the recipients to sign the document in the defined order.</cmd>
+        <info>
+          <ul>
+            <li>Drag and drop the recipient to change the signing order.</li>
+            <li>Enter the order for recipients to allow the recipients to sign the document in the defined order.</li>
+          </ul>
+        </info>
+        <info>
+          <p>If you have entered multiple recipients, you can perform any of the following steps, if required.</p>
+        </info>
+      </step>
+      <step>
+        <cmd>Select the <b>I need to sign</b>, if you, as a user, want to sign the document as well. If you select this option, you will have the option of selecting whether you want to sign the document first or last. Click<b> First</b> if you want to sign the document before your recipient signs the document. Click <b>Last</b> if you want to sign the document after your recipients sign the document. </cmd>
+      </step>
+      <step>
+        <cmd>Select <b>Host signing for the first signer</b> to allow the sender host in-person signing for the first signer.</cmd>
+      </step>
+      <step>
+        <cmd>Under <b>Identity Verification</b>, select <b>Email</b> or <b>Password</b>. For Password, you must enter the password in <b>Password</b> text box.</cmd>
+        <info>
+          <p>Under <b>Identity Verification</b>, select <b>Email</b> or <b>Password</b>. For Password, you must enter the password in <b>Password</b> text box.</p>
+        </info>
+      </step>
+      <step>
+        <cmd>Under the <b>Details</b> section, The <b>Agreement Name </b>and<b> Message</b> are displayed<b>. </b>For <b>Opportunity</b>, click the <fig><image href="../attachments/190353539/190353538.png" placement="inline"><alt></alt></image></fig> icon and select an opportunity that you want to associate with this agreement. For<b> Contract</b>, click the <fig><image href="../attachments/190353539/190353538.png" placement="inline"><alt></alt></image></fig> icon and select a contract that you want to associate with this agreement. </cmd>
+        <info>
+          <ul>
+            <li>For Opportunity , click the icon and select an opportunity that you want to associate with this agreement.</li>
+            <li>For Contract , click the icon and select a contract that you want to associate with this agreement.</li>
+          </ul>
+        </info>
+        <info>
+          <p>Under the <b>Details</b> section, The <b>Agreement Name </b>and<b> Message</b> are displayed<b>. </b></p>
+        </info>
+      </step>
+      <step>
+        <cmd>Under the <b>Options</b> section, select the following values:Select the <b>Password Protect the signed document</b> to force users to enter the password before they open the document that you have sent. You must enter the password in <b>Password</b> text box. Select the appropriate <b>Completion Deadline </b>for the agreement.Select an option from <b>Create Reminder </b>to enable the reminder for the document you want to send. You can select the frequency of reminders as well. The available options are.OptionDescription<b>Never</b>Select this option if you do not want to send any reminder to your recipient(s).<b>Every Day, Until Signed</b>Select this option if you want to send a reminder to your recipient to sign the document, every day.<b>Every Week, Until Signed</b>Select this option if you want to send a reminder to your recipient to sign the document, every week.Select the <b>Recipient Language</b>. Select the <b>Signature Type</b>. The available options are:<b>eSignature</b> <b>Written Signature</b>  </cmd>
+        <info>
+          <ul>
+            <li>Select the Password Protect the signed document to force users to enter the password before they open the document that you have sent. You must enter the password in Password text box.</li>
+            <li>Select the appropriate Completion Deadline for the agreement .</li>
+            <li>Select an option from Create Reminder to enable the reminder for the document you want to send. You can select the frequency of reminders as well. The available options are. Option Description Never Select this option if you do not want to send any reminder to your recipient(s). Every Day, Until Signed Select this option if you want to send a reminder to your recipient to sign the document, every day. Every Week, Until Signed Select this option if you want to send a reminder to your recipient to sign the document, every week.</li>
+            <li>Select the Recipient Language .</li>
+            <li>Select the Signature Type . The available options are: eSignature Written Signature</li>
+          </ul>
+        </info>
+        <info>
+          <p>Under the <b>Options</b> section, select the following values:</p>
+        </info>
+      </step>
+      <step>
+        <cmd>If you want to add more documents to the existing attachments, for eSignature, click <b>Add Files </b>and upload the document that you want to send.<b> </b> </cmd>
+        <info>
+          <note type="note">
+            <p>Note</p>
+            <note type="note">
+              <p>Salesforce documents and content files can also be added as agreements. To do so click on <b>Salesforce Content or CRM Files</b> and search for the appropriate document. Click <b>Salesforce Documents</b> if your agreement already exists as any Salesforce documents.</p>
+            </note>
+          </note>
+        </info>
+      </step>
+      <step>
+        <cmd>Select the <b>Preview and Add Signature Fields</b>, If you want to preview the document or update the position of signature fields before the document is sent for eSignature. Click <b>Next</b>.Drag the required fields to the intended area.</cmd>
+        <info>
+          <ul>
+            <li>Click Next .</li>
+            <li>Drag the required fields to the intended area.</li>
+          </ul>
+        </info>
+        <info>
+          <p>Select the <b>Preview and Add Signature Fields</b>, If you want to preview the document or update the position of signature fields before the document is sent for eSignature. </p>
+        </info>
+      </step>
+      <step>
+        <cmd>Click <b>Send</b>.</cmd>
+      </step>
+    </steps>
+    <result>
+      <p>Adobe Sign Services enables you to use Adobe Approvals to perform C2A (click-to-accept) on the agreement/proposal. When you approve a quote/proposal or agreement using Adobe Approvals, the status of the quote/proposal or agreement is automatically updated to <b>Fully Signed</b>.</p>
+      <p>The Status and Status Category fields will be updated if the Recipients are set as an <b>Acceptor </b>or <b>Signer</b>. </p>
+    </result>
+  </taskbody>
+</task>
